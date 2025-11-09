@@ -1,0 +1,59 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FBF4DB;
+}
+h1{
+    text-align: center;
+    font-family: 'Poppins';
+    text-decoration: underline;
+}
+.contact{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 30px;
+    font-size: 20px;
+}
+.pic{
+    width:300px;
+    height:430px;
+    background-image: url(images/co1.jpg);
+    background-size: cover;
+    border-right: 2px solid gray; 
+    padding-right: 20px;
+}
+.right{
+    padding-left: 40px;
+    padding-right: 130px;
+    font-family: 'Poppins';
+}
+.left{
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Poppins';
+    font-style: italic;
+    font-size: 20px;
+    border-right: 2px solid gray;
+}
+input{
+    padding:3.5px;
+    border-radius:5px;
+}
+button{
+    width:150px;
+    padding:5px;
+}
+.backbut{
+    font-family: 'Poppins';
+    text-decoration: none;
+    color:brown;
+    padding-left: 8px;
+    padding-top: 2px;
+    width:50px;
+    background-color: rgba(244, 234, 215, 0.249);
+    border-radius: 15px;
+}

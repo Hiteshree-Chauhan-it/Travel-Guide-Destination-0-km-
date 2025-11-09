@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Travel Guide</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Handlee&family=Kalam:wght@300;400;700&family=Luckiest+Guy&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Back Button -->
+    <button class="backbut" onclick="location.href='index.php'">Back</button>
+
+    <div class="login">
+        <div class="right">
+            <h1>Login to Your Account</h1>
+            <hr><br>
+
+            <!-- Login Form -->
+            <!-- Canonical handler: ../PHP/login_process.php -->
+            <form action="login_process.php" method="post">
+                <!-- Email -->
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <br><br>
+
+                <!-- Password -->
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                <br><br>
+
+                <!-- Remember Me -->
+                <label>
+                    <input type="checkbox" name="remember"> Remember Me
+                </label>
+                <br><br>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <br>
+            <hr>
+
+            <!-- Register Navigation -->
+            <p>Don't have an account? Create a new one:</p>
+            <button onclick="location.href='register.html'">Register</button>
+        </div>
+
+        <div class="left">
+            <!-- Optional illustration or design -->
+        </div>
+    </div>
+</body>
+
+</html>

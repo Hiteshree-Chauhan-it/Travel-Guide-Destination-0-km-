@@ -1,0 +1,46 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(images/log1.jpg);
+    font-family: 'Poppins';
+}
+.login{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 70px;
+    font-size: 20px;
+}
+.left{
+    width:400px;
+    height:400px;
+    border-radius: 50%;
+    background-image: url(images/login.jpg);
+    background-size: cover;
+}
+button{
+    width:150px;
+    padding:5px;
+    border-radius:15px;
+    background-color: rgb(206, 209, 211);
+}
+input{
+    padding:3.5px;
+    border-radius:5px;
+}
+button:hover{
+    background-color: rgba(202, 204, 206, 0.61);
+}
+.backbut{
+    font-family: 'Poppins';
+    text-decoration: none;
+    color:brown;
+    padding-left: 8px;
+    padding-top: 2px;
+    width:50px;
+    background-color: rgba(244, 234, 215, 0.249);
+    border-radius: 15px;
+}

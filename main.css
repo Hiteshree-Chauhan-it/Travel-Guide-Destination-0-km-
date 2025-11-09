@@ -1,0 +1,212 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FAF7F3;
+}
+
+.navbar {
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 20px;
+    background-color: #F0E4D3;
+    position: fixed;
+    width: 100%;
+}
+
+.navright ul {
+    display: flex;
+    gap: 30px;
+    font-family: 'Poppins';
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(5, 5, 5);
+}
+
+a:hover {
+    color: #D9A299;
+    color: #901E3E;
+}
+
+li {
+    list-style-type: none;
+}
+
+.navleft {
+    font-size: 35px;
+    font-family: 'Dancing Script';
+    padding-bottom: 0.5px;
+}
+input{
+    font-family: 'Poppins';
+}
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.First {
+    padding-top: 100px;
+    padding-left: 100px;
+    height: 590px;
+    font-size: 16.5px;
+    font-family: 'Poppins';
+}
+
+.First h2 {
+    font-family: 'Poppins';
+    text-decoration: underline 1px;
+}
+
+button {
+    width: 80px;
+    padding: 3px;
+    background-color: #D9A299;
+    border-radius: 7px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.Fbox {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    padding-right: 15px;
+}
+.Fpic {
+    display: flex;  
+    gap: 20px;
+}
+
+.Fpic img {
+    width: 200px;
+    height: auto;
+    padding-top:60px;
+    border-radius: 10px;
+}
+.First h5{
+    font-size: large;
+}
+.Second h3{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Monomakh';
+    font-weight: 20px;
+    text-transform: uppercase;
+    text-decoration:underline;
+    background-color: #F0E4D3;
+}
+.Second h4{
+    text-align: center;
+    font-size: 45px;
+    font-family: 'Times New Roman';
+    background-color: #DCC5B2;
+}
+.grid1{
+    display:grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:20px;
+    padding:10px;
+    padding: 20px;
+    padding-left: 50px;
+}
+.grid1 img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, filter 0.3s ease;
+  padding: 10px;
+  transform-origin: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.card p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.grid1:hover .card {
+  transform: scale(0.95);
+  filter: drop-shadow(0.1px);
+}
+
+.grid1 .card:hover {
+  transform: scale(1.05);
+  filter: none;
+  z-index: 1;
+}
+.custom-footer {
+  background-color: #ecc1ba;
+  padding: 40px 50px;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-left: 20px;
+}
+
+.footer-section {
+  flex: 1 1 300px;
+  padding-left: 60px;
+}
+
+.footer-section h3 {
+  color: #4b2525;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.footer-section a {
+  color: #2d2d2d;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #444;
+}

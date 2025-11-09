@@ -1,0 +1,85 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(images/log1.jpg);
+    font-family: 'Poppins';
+}
+.login{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 60px;
+    font-size: 15px;
+}
+.left{
+    width:400px;
+    height:400px;
+    border-radius: 50%;
+    background-image: url(images/login.jpg);
+    background-size: cover;
+
+}
+button{
+    width:150px;
+    padding:5px;
+    border-radius:15px;
+    background-color: rgb(206, 209, 211);
+}
+input{
+    padding:3.5px;
+    border-radius:5px;
+}
+button:hover{
+    background-color: rgba(202, 204, 206, 0.61);
+}
+.backbut{
+    font-family: 'Poppins';
+    text-decoration: none;
+    color:brown;
+    padding-left: 8px;
+    padding-top: 2px;
+    width:50px;
+    background-color: rgba(244, 234, 215, 0.249);
+    border-radius: 15px;
+}
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #EEE6CA;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    display: none;
+    z-index: 2000;
+    animation: fadeIn 0.4s ease;
+}
+
+.popup p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #896C6C;
+}
+
+.popup button {
+    background: #896C6C;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.popup button:hover {
+    background: #6e5555;
+}
+
+/* .hidden {
+    display: none;
+} */

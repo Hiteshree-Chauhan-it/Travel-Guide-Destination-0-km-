@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Trip Recommender</title>
+    <link rel="stylesheet" href="recommendation.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navleft">Destination 0 km</div>
+        <div class="navright"> 
+            <ul>
+                <li><a href="#">Home</a></li> 
+                <li><a href="#">Destinations</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <form id="tripForm">
+            <h3>Find Your Perfect Trip</h3>
+            <label for="budget">Your Budget (₹):</label>
+            <input type="number" id="budget" required>
+
+            <label for="days">Number of Days:</label>
+            <input type="number" id="days" required>
+
+            <button type="submit">Get Recommendations</button>
+        </form>
+
+        <div class="recommendations" id="recommendations"></div>
+
+        <div style="text-align:center;">
+            <button id="prevBtn">Previous</button>
+            <button id="nextBtn">Next</button>
+        </div>
+    </div>
+
+    <div class="custom-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#">Top Picks</a></li>
+                    <li><a href="#">Budget Trips</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="#">Email Us</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 Travel Guide Project</div>
+    </div>
+
+    <script src="recommendation.js"></script>
+</body>
+</html>

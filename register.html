@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Handlee&family=Kalam:wght@300;400;700&family=Luckiest+Guy&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <button class="backbut" onclick="location.href='index.html'">Back</button>
+    <div class="login">
+        <div class="right">
+            <h1>Register to your Account</h1>
+            <hr>
+            <hr><br>
+
+            <!-- ✅ Correct Form -->
+            <form id="registerForm" action="register_submit.php" method="POST">
+
+                <!-- Full Name -->
+                <label for="name">Full Name:</label>
+                <input type="text" id="registerusername" placeholder="Enter Full Name" name="name" required>
+                <div class="error" id="usernameError"></div>
+                <br>
+
+                <!-- Email -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="registeremail" name="email" required placeholder="Enter E-Mail"
+                    autocomplete="email">
+                <div class="error" id="emailError"></div>
+                <br>
+
+                <!-- Password -->
+                <label for="password">Password:</label>
+                <input type="password" id="registerpassword" name="password" required placeholder="Enter password">
+                <div id="passwordStrength">
+                    <div id="strengthContainer" style="width:25%; height:6px; margin-top:2px;"></div>
+                    <div class="strength-Bar" id="strengthBar" style="height:6px; width:0;"></div>
+                </div>
+                <p id="strengthText" style="font-weight: bold; margin-top: 5px;"></p>
+                <div class="error" id="passwordError"></div>
+                <br>
+
+                <!-- Confirm Password -->
+                <label for="confirm">Confirm Password:</label>
+                <input type="password" id="registerconfirm" name="confirm" required
+                    placeholder="Enter confirmed password">
+                <div class="error" id="confirmError"></div>
+                <br>
+
+                <button type="submit">Register</button>
+            </form>
+            <br>
+            <hr>
+            <hr>
+            <p>Already have account .. Click to login </p>
+            <button onclick="location.href='login.html'">Login</button>
+        </div>
+
+        <div class="left"></div>
+
+        <div id="popup" class="popup hidden">
+            <p>Thank you for your recommendation!</p>
+            <button id="close-popup">Close</button>
+        </div>
+    </div>
+
+    <script src="register.js" defer></script>
+</body>
+
+</html>

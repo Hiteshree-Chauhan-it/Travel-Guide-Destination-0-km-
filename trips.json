@@ -1,0 +1,90 @@
+[
+    {
+        "destination": "Manali",
+        "daysRequired": 3,
+        "budget": 7000,
+        "type": "Mountain",
+        "description": "A serene hill station with snow-capped peaks.",
+        "image": "images/manali.jpg"
+    },
+    {
+        "destination": "Goa", 
+        "daysRequired": 4,
+        "budget": 9500,
+        "type": "Beach",
+        "description": "Sun, sand, and sea with vibrant nightlife.",
+        "image": "images/goa.jpg"
+    },
+    {
+        "destination": "Jaipur",
+        "daysRequired": 2,
+        "budget": 5000,
+        "type": "Heritage",
+        "description": "Explore forts, palaces, and Rajasthani culture.",
+        "image": "images/jaipur1.jpg"
+    },
+    {
+        "destination": "Rishikesh",
+        "daysRequired": 3,
+        "budget": 6000,
+        "type": "Adventure",
+        "description": "Yoga, rafting, and spiritual vibes.",
+        "image": "images/rishikesh.jpg"
+    },
+    {
+        "destination": "Udaipur",
+        "daysRequired": 2,
+        "budget": 5500,
+        "type": "Romantic",
+        "description": "City of lakes and royal charm.",
+        "image": "images/udaipur.jpg"
+    },
+    {
+        "destination": "Darjeeling",
+        "daysRequired": 4,
+        "budget": 8500,
+        "type": "Hill Station",
+        "description": "Tea gardens and Himalayan views.",
+        "image": "images/darjeeling.jpg"
+    },
+    {
+        "destination": "Pondicherry",
+        "daysRequired": 3,
+        "budget": 7500,
+        "type": "Beach",
+        "description": "French colonial charm and calm beaches.",
+        "image": "images/pondicherry.jpg"
+    },
+    {
+        "destination": "Mysore",
+        "daysRequired": 2,
+        "budget": 4800,
+        "type": "Cultural",
+        "description": "Palaces, gardens, and rich history.",
+        "image": "images/thekaddy.jpg"
+    },
+    {
+        "destination": "Leh-Ladakh",
+        "daysRequired": 5,
+        "budget": 12000,
+        "type": "Adventure",
+        "description": "Breathtaking landscapes and monasteries.",
+        "image": "images/leh.jpg"
+    },
+    {
+        "destination": "Kodaikanal",
+        "daysRequired": 3,
+        "budget": 6800,
+        "type": "Nature",
+        "description": "Lakes, waterfalls, and misty hills.",
+        "image": "images/kodaikanal.jpg"
+    },
+    {
+        "destination": "Andaman Islands",
+        "daysRequired": 5,
+        "budget": 15000,
+        "type": "Island",
+        "description": "Crystal-clear waters and coral reefs.",
+        "image": "images/andaman.jpg"
+    }
+]

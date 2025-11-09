@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main h4{
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Poppins';
+}
+.navbar {
+    background-color: #F0E4D3;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navleft {
+    font-size: 24px;
+    font-weight: bold;
+    color: brown;
+    font-family: 'Dancing Script';
+}
+
+.navright ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navright ul li a {
+    text-decoration: none;
+    color: brown;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    font-family: 'Poppins';
+}
+
+.navright ul li a:hover {
+    color: #4b2c2c;
+}
+
+.container {
+    padding: 40px 20px;
+    background-color: white;
+    flex: 1;
+    text-align: center;
+}
+
+.container h2 {
+    color: #4b2c2c;
+    margin-bottom: 30px;
+    font-family: 'Gloock';
+}
+
+.grid1 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #FAF7F3;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 260px;
+    height: 400px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 15px;
+    color: #4b2c2c;
+    font-weight: bold;
+    font-family: 'Poppins';
+}
+
+.custom-footer {
+    background-color: #D9A299;
+    color: white;
+    padding: 30px 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    padding-bottom: 20px;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer-section ul li,
+.footer-section p {
+    margin-bottom: 6px;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #b87469;
+}

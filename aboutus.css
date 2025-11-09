@@ -1,0 +1,30 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(images/abo2.jpg);
+}
+h1{
+    text-decoration: underline;
+    text-align: center;
+    font-family: 'Poppins';
+}
+p{
+    /* background-color: rgba(240, 248, 255, 0.308); */
+    padding:50px 50px 1px 50px;
+    font-size: 20px;
+}
+.backbut{
+    font-family: 'Poppins';
+    text-decoration: none;
+    color:brown;
+    padding-left: 8px;
+    padding-top: 3px;
+    padding-right: 5px;
+    padding-bottom: 2px;
+    width:50px;
+    background-color: rgba(244, 234, 215, 0.249);
+    border-radius: 15px;
+}

@@ -1,0 +1,144 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  height: 100vh;
+  background-image: url(images/trek.jpg);/* Replace with your image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+}
+
+.navleft {
+  font-size: 34px;
+  font-family: 'Dancing Script', cursive;
+}
+
+.navright ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navright li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.navright li a:hover {
+  color: #fba518;
+}
+
+.hamburger {
+  font-size: 30px;
+  cursor: pointer;
+  display: none;
+}
+
+/* Content centered */
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 100px; /* offset for fixed navbar */
+}
+
+.First {
+  font-size: 40px;
+  font-family: 'Handlee';
+  margin-bottom: 10px;
+}
+
+.Second {
+  font-size: 60px;
+  font-family: 'Luckiest Guy';
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.Enter {
+  font-size: 20px;
+  font-family: 'Handlee';
+  margin-bottom: 20px;
+}
+
+.Enter button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  background: rgba(248,244,225,0.7);
+  transition: 0.3s;
+}
+
+.Enter button:hover {
+  background: #fba518;
+  color: white;
+}
+
+/* Mobile styles */
+@media (max-width: 696px) {
+  .hamburger {
+    display: block;
+  }
+
+  .navright {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.95);
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navright.show {
+    display: flex;
+  }
+
+  .navright ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 0;
+  }
+}
+
+/* Desktop styles */
+@media (min-width: 697px) {
+  .navright {
+    display: flex !important;
+  }
+  .hamburger {
+    display: none !important;
+  }
+}
